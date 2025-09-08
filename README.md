@@ -1,2 +1,2 @@
-# spring-boot-security-using-keycloak
-spring-boot-security-using-keycloak
+# spring-boot-security-iam-keycloak
+spring-boot-security-iam-keycloak
